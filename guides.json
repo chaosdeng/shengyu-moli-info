@@ -31,7 +31,7 @@
   },
   {
     "id": "install-login",
-    "title": "正式服安装与登录图文攻略",
+    "title": "正式服 R9 安装与登录图文攻略",
     "summary": "正式服 R9 · 2026 年 12 月 8 日更新。从 QQ 群文件获取整包，按图解压、登录和进图。附 Win7 SP1 64 位组件安装及快捷登录说明。",
     "category": "新服资料",
     "sections": [
@@ -39,7 +39,7 @@
         "heading": "解压 R9，打开「聖域魔力.exe」",
         "text": "从 QQ 群文件下载正式服 R9 整包。文件名是 ShengyuMoli-formal-r9-Win7SP1-x64.zip，Windows 7、10、11 玩家使用同一个包。把 ZIP 完整解压到一个新文件夹，Win7 建议用 7-Zip。打开解压后的「聖域魔力正式服」文件夹，双击图中红框里的「聖域魔力.exe」。如果系统隐藏了扩展名，图标下面会显示「聖域魔力」。",
         "image": {
-          "src": "./art/install-r5/entry.webp",
+          "src": "./art/install-r9/entry.webp",
           "alt": "解压后的游戏文件夹，红框标出了启动程序。",
           "width": 512,
           "height": 418
@@ -49,7 +49,7 @@
         "heading": "首次打开时安装组件",
         "text": "组件齐全时会直接打开登录器。Windows 10、11 首次打开若提示安装 .NET Framework 4.8 或 WebView2，点「确定」，按提示安装，期间保持联网。Windows 7 SP1 64 位遇到组件提示时，按文末步骤操作。",
         "image": {
-          "src": "./art/install-r5/setup.webp",
+          "src": "./art/install-r9/setup.webp",
           "alt": "首次启动时，点「确定」安装提示的组件。",
           "width": 682,
           "height": 274
@@ -59,7 +59,7 @@
         "heading": "提示重启时怎么做",
         "text": "先保存手头的工作，重启电脑，再双击「聖域魔力.exe」。网吧或共用电脑如果需要管理员密码，或提示 PowerShell 无法运行，请联系电脑管理员。",
         "image": {
-          "src": "./art/install-r5/restart.webp",
+          "src": "./art/install-r9/restart.webp",
           "alt": "安装完成后的重启提示。",
           "width": 492,
           "height": 172
@@ -67,9 +67,9 @@
       },
       {
         "heading": "打开登录器，点「开始游戏」",
-        "text": "第一次玩，点右下角「开始游戏」。已保存账号的玩家可以打开「游戏账号密码快捷登录」，双击要玩的账号。正常登录后会直接看到服务器列表。",
+        "text": "第一次玩，点右下角「开始游戏」。已保存账号的玩家可以打开「游戏账号密码快捷登录」，双击要玩的账号。正常登录后会直接看到服务器列表。 图中「12.06」是登录器内的更新公告日期。本次 QQ 群分发的整包版本为 R9。",
         "image": {
-          "src": "./art/install-r5/launcher.webp",
+          "src": "./art/install-r9/launcher.webp",
           "alt": "登录器右下角红框里的「开始游戏」。",
           "width": 612,
           "height": 446
@@ -79,7 +79,7 @@
         "heading": "下载补丁时看进度",
         "text": "有补丁时，进度条会显示百分比、已下载量和总大小。等下载、校验和安装完成，登录器会继续启动游戏。",
         "image": {
-          "src": "./art/install-r5/patch.webp",
+          "src": "./art/install-r9/patch.webp",
           "alt": "测试补丁的进度示例，实际大小以自己窗口显示为准。",
           "width": 774,
           "height": 162
@@ -89,7 +89,7 @@
         "heading": "首次注册或登录已有账号",
         "text": "第一次玩，在自己的电脑上输入想注册的普通账号和密码，再点「启动游戏」。正式服会按注册电脑登记账号。已有账号请直接输入原账号和密码。在共用电脑上直接输入即可。",
         "image": {
-          "src": "./art/install-r5/account.webp",
+          "src": "./art/install-r9/account.webp",
           "alt": "账号登录窗口，填好后点「启动游戏」。",
           "width": 474,
           "height": 270
@@ -99,7 +99,7 @@
         "heading": "选线，创建或选择角色",
         "text": "进入游戏窗口后，依次选择服务器和线路。新账号点击空角色位下方的按钮；已有角色直接点角色下方的「登入」。",
         "image": {
-          "src": "./art/install-r5/roles.webp",
+          "src": "./art/install-r9/roles.webp",
           "alt": "左边是已有角色，右边是空角色位。",
           "width": 414,
           "height": 312
@@ -109,7 +109,7 @@
         "heading": "建角后进入地图",
         "text": "选好外观，填写角色名，用「＋」分配基本点数和属性点。点「确定」并确认，回到角色列表，再点「登入」。进入地图后试着走几步。",
         "image": {
-          "src": "./art/install-r5/map.webp",
+          "src": "./art/install-r9/map.webp",
           "alt": "左图是建角时的点数分配，右图是成功进图后的画面。",
           "width": 768,
           "height": 358
@@ -123,7 +123,7 @@
         "heading": "Win7 SP1 64 位：首次安装组件",
         "text": "双击整包里的「聖域魔力.exe」。如果缺少组件，启动程序会打开包内的修复工具，按窗口提示继续即可。遇到重启提示，先保存工作并重启，再从同一文件夹双击「聖域魔力.exe」。看到「组件已就绪」后即可继续打开登录器。",
         "image": {
-          "src": "./art/install-r5/win7.webp",
+          "src": "./art/install-r9/win7.webp",
           "alt": "Win7 修复程序提示「组件已就绪」后，可以重新打开登录器。",
           "width": 610,
           "height": 272
